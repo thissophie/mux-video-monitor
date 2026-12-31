@@ -23,3 +23,10 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
+
+/* Reserve one icon's width while the font loads and "volume_off" is plain text. */
+#mute-button button {
+  box-sizing: content-box;
+  width: 1em;
+  overflow: hidden;
+}
